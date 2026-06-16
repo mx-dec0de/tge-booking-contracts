@@ -1,0 +1,21 @@
+{
+  "name": "ticket-wave-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ERC-20 priced ticket sale waves with ERC-721 ticket issuance.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:ticket-nft": "hardhat run scripts/deployTicketNFT.js",
+    "deploy:booking": "hardhat run scripts/deployTicketBooking.js",
+    "set:minter": "hardhat run scripts/setTicketMinter.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.10"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}
